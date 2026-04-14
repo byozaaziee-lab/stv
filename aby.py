@@ -8,7 +8,7 @@ from pymongo import MongoClient
 
 API_ID = 32170185
 API_HASH = "27fdeb3b05889ef614903a87cada5e72"
-BOT_TOKEN = "8744503418:AAFOA4yaXoUdQuh3yK-LOtCeT-SBRuZnn2o"
+BOT_TOKEN = "8560895118:AAFiKsLWZ-mxok1Nw6SaiRfJZqa6W1fnUr8"
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
